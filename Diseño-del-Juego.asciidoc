@@ -93,15 +93,17 @@ se encuentra con diferentes enemigos, que suben cada vez más la dificultad de d
 ##### ¿Qué  estado(s)  emocional(es)  intenta  provocar  el  juego:  felicidad,  emoción, calma, sorpresa, orgullo, tristeza, tensión, miedo, frustración?
 * e) El juego genera una sensación de adrenalina, felicidad y emoción.
 
-##### ¿Qué  hace  que  el  juego  sea  "divertido"?  Algunos  jugadores  pueden  disfrutar  de  los gráficos,   la   música,   la   historia   o   las   emociones   evocadas   por   el   juego.   Otras                           características que los jugadores pueden disfrutar incluyen la
-1. fantasía (simulando experiencias que uno no tiene en la vida real)
-2. juego de roles (identificación con un personaje)
-3. competencia  (contra  otros  jugadores  o  contra  registros  previamente establecidos por uno mismo)
-4. cooperación (trabajando con otros hacia un objetivo común)
-5. compasión (proporcionar asistencia o rescatar a otros)
-6. descubrimiento (encontrar objetos o explorar un mundo)
-7. superar desafíos (como derrotar enemigos o resolver acertijos)
-8. colección (incluidos elementos del juego o insignias / trofeos por logros)
+##### ¿Qué  hace  que  el  juego  sea  "divertido"?  Algunos  jugadores  pueden  disfrutar  de  los gráficos,   la   música,   la   historia   o   las   emociones   evocadas   por   el   juego. Otras características que los jugadores pueden disfrutar incluyen la: 
+* . 
+1. fantasía (simulando experiencias que uno no tiene en la vida real).
+2. juego de roles (identificación con un personaje).
+3. competencia  (contra  otros  jugadores  o  contra  registros  previamente establecidos por uno mismo).
+4. cooperación (trabajando con otros hacia un objetivo común).
+5. compasión (proporcionar asistencia o rescatar a otros).
+6. descubrimiento (encontrar objetos o explorar un mundo).
+7. superar desafíos (como derrotar enemigos o resolver acertijos).
+8. colección (incluidos elementos del juego o insignias / trofeos por logros).
 9. aspectos  sociales  (tanto  dentro  del  juego  como  comunidades  que  se forman alrededor del juego).
+
 * f) Lo que hace a este juego divertido:
 Es  que  hay  que  tener  la  habilidad  mental  de  pensar  donde  poner  las  bombas  sin acorralarte, destruir a tus enemigos, también conseguir vidas o aumentar el número de bombas mediante objetos que puedes encontrar a lo largo del juego, además de que el personaje tiene un propósito que es salir para convertirse en humano.
